@@ -41,7 +41,7 @@
 		"yaml": "^2.9.0"
 	},
 	"devDependencies": {
-		"@dragunovartem99/flow": "^0.1.1",
+		"@dragunovartem99/flow": "^1.0.0",
 		"@dragunovartem99/oxfmt-config": "^2.1.0",
 		"@dragunovartem99/oxlint-config": "^3.1.0",
 		"@types/node": "^26.0.0",
